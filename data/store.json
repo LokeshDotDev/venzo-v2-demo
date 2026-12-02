@@ -1,0 +1,242 @@
+{
+  "products": [
+    {
+      "id": "g-varsity",
+      "like": "an atelier press on full steam",
+      "no": "01",
+      "name": "Matte Atelier Varsity",
+      "kind": "Jacket",
+      "price": 2899,
+      "db": 96,
+      "room": "#ffc93c",
+      "ink": "#1a0f2e",
+      "w": 1.2,
+      "depth": 0.1,
+      "rough": 0.9,
+      "sheen": 0.5,
+      "fabric": "24oz melton wool · cream sleeves",
+      "blurb": "Cut boxy in our Parvat Patiya studio. Heavyweight melton wool body, chenille crest, six embroidered patches, zero compromise on drape.",
+      "notes": [
+        "Chenille patches stitched down by hand",
+        "Quilted satin lining, deep inside pocket",
+        "Ribbed collar & cuffs knitted to hold shape"
+      ]
+    },
+    {
+      "id": "g-sukajan",
+      "like": "the front row at a late show",
+      "no": "02",
+      "name": "Surat Stitch Souvenir",
+      "kind": "Bomber",
+      "price": 3199,
+      "db": 112,
+      "room": "#8fd4ff",
+      "ink": "#1a0f2e",
+      "w": 1.2,
+      "depth": 0.09,
+      "rough": 0.42,
+      "sheen": 1,
+      "fabric": "Acetate satin · 310,000 stitches",
+      "blurb": "Eleven hours on the embroidery loom per back panel in Surat. Heavy satin sheen that catches streetlamps without asking permission.",
+      "notes": [
+        "310,000-stitch back panel embroidery",
+        "Raglan sleeve with tonal piping all the way down",
+        "Reverses to matte jet black for quiet nights"
+      ]
+    },
+    {
+      "id": "g-puffer",
+      "like": "midnight traffic on Dumas Road",
+      "no": "03",
+      "name": "Street Cropped Puffer",
+      "kind": "Puffer",
+      "price": 2799,
+      "db": 104,
+      "room": "#2c1658",
+      "ink": "#fff3df",
+      "w": 1.2,
+      "depth": 0.15,
+      "rough": 0.28,
+      "sheen": 0,
+      "fabric": "Wet-look ripstop · 700-fill thermal",
+      "blurb": "Cropped above the beltline so 14oz baggy denim stacks cleanly underneath. Glossy ripstop shell built for winter drops.",
+      "notes": [
+        "700-fill lightweight recycled insulation",
+        "Two-way matte hardware zip",
+        "High-vis lime lining with hidden stash pocket"
+      ]
+    },
+    {
+      "id": "g-knit",
+      "like": "an espresso machine at 8 AM",
+      "no": "04",
+      "name": "Atelier Brushed Cardigan",
+      "kind": "Knit",
+      "price": 2199,
+      "db": 99,
+      "room": "#ff9fd0",
+      "ink": "#1a0f2e",
+      "w": 1.2,
+      "depth": 0.085,
+      "rough": 1,
+      "sheen": 1,
+      "fabric": "Brushed kid mohair blend · 5 gauge",
+      "blurb": "Knitted slowly in 5-gauge yarn and hand-brushed twice for a soft halo. Layered over a 260 GSM boxy tee or worn solo.",
+      "notes": [
+        "Intarsia knitted motif — never screen-printed",
+        "Horn-finish tonal buttons down the placket",
+        "Dropped shoulder cut with ribbed hem"
+      ]
+    },
+    {
+      "id": "g-rugby",
+      "tile": "#a895ff",
+      "like": "a rooftop crowd before sunset",
+      "no": "05",
+      "name": "Drop 04 Heavy Rugby",
+      "kind": "Shirt",
+      "price": 1499,
+      "db": 88,
+      "room": "#fff3df",
+      "ink": "#1a0f2e",
+      "w": 1.18,
+      "depth": 0.07,
+      "rough": 0.95,
+      "sheen": 0.3,
+      "fabric": "320 GSM cotton jersey · twill collar",
+      "blurb": "Heavyweight combed cotton jersey with a crisp white twill collar and concealed rubber buttons. Built to outlast trends.",
+      "notes": [
+        "Pre-shrunk enzyme-washed 320 GSM jersey",
+        "Felt appliqué crest on chest & back",
+        "Reinforced herringbone taped placket"
+      ]
+    },
+    {
+      "id": "g-hoodie",
+      "like": "bass humming through concrete",
+      "no": "06",
+      "name": "420 GSM Boxy Hoodie",
+      "kind": "Hoodie",
+      "price": 1999,
+      "db": 91,
+      "room": "#d6f73a",
+      "ink": "#1a0f2e",
+      "w": 1.24,
+      "depth": 0.1,
+      "rough": 1,
+      "sheen": 0.6,
+      "fabric": "420 GSM brushed loopback fleece",
+      "blurb": "Venzo's flagship winter block: ultra-heavy 420 GSM brushed fleece, zero-drawstring double-lined hood, and crisp dropped shoulders.",
+      "notes": [
+        "420 GSM heavy cotton fleece, brushed inside",
+        "Chain-stitched chest & back lettering",
+        "Double-lined hood that holds its structure"
+      ]
+    },
+    {
+      "id": "g-denim",
+      "like": "a shuttle loom in full run",
+      "no": "07",
+      "name": "14oz Chore Jacket",
+      "kind": "Jacket",
+      "price": 2499,
+      "db": 94,
+      "room": "#ff5a12",
+      "ink": "#1a0f2e",
+      "w": 1.16,
+      "depth": 0.075,
+      "rough": 0.92,
+      "sheen": 0.2,
+      "fabric": "14oz rigid denim · contrast stitch",
+      "blurb": "Tailored from our signature 14oz rigid cotton denim. Every patch is lock-stitched in Surat, paired with deep utility pockets.",
+      "notes": [
+        "14oz rinsed selvedge cotton denim",
+        "Seven custom-woven Venzo patches",
+        "Triple-needle seams in tangerine thread"
+      ]
+    },
+    {
+      "id": "g-shirt",
+      "like": "a Sunday drive along the coast",
+      "no": "08",
+      "name": "Resort Linen Camp Shirt",
+      "kind": "Shirt",
+      "price": 1499,
+      "db": 101,
+      "room": "#18a957",
+      "ink": "#fff3df",
+      "w": 1.14,
+      "depth": 0.055,
+      "rough": 0.8,
+      "sheen": 0.3,
+      "fabric": "Pure flax linen · resort cut",
+      "blurb": "Breathable summer weave engineered for humid Indian evenings. Open Cuban collar, boxy drape, and effortless old-money ease.",
+      "notes": [
+        "100% breathable flax-linen weave",
+        "Mother-of-pearl finish buttons",
+        "Cut boxy to pair with Korean pleated trousers"
+      ]
+    }
+  ],
+  "soldCounts": {
+    "g-varsity": 212,
+    "g-sukajan": 281,
+    "g-puffer": 249,
+    "g-knit": 198,
+    "g-rugby": 133,
+    "g-hoodie": 176,
+    "g-denim": 157,
+    "g-shirt": 224
+  },
+  "quotes": [
+    {
+      "q": "The zero-sag collar sits crazy clean and the boxy drape beats labels thrice the price.",
+      "who": "Devansh",
+      "no": "06",
+      "db": 31
+    },
+    {
+      "q": "Visited Parvat Patiya first, then ordered two more drops to Bandra the same night.",
+      "who": "Kabir",
+      "no": "01",
+      "db": 44
+    },
+    {
+      "q": "14oz denim and cropped outerwear stack so sharply over sneakers people keep asking where it's from.",
+      "who": "Arjun",
+      "no": "07",
+      "db": 38
+    },
+    {
+      "q": "Wore the linen edit to a gallery opening in Ahmedabad. Three people asked for the @.",
+      "who": "Rohan",
+      "no": "08",
+      "db": 52
+    },
+    {
+      "q": "420 GSM fleece feels like armour in winter without looking sloppy.",
+      "who": "Siddharth",
+      "no": "03",
+      "db": 27
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-MX6201NG",
+      "createdAt": "2026-12-02T11:39:45.628Z",
+      "status": "new",
+      "items": [
+        {
+          "id": "g-varsity",
+          "name": "Matte Atelier Varsity",
+          "no": "01",
+          "size": "M",
+          "qty": 1,
+          "price": 2899
+        }
+      ],
+      "total": 2899
+    }
+  ],
+  "waitlist": []
+}
